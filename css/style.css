@@ -1,0 +1,353 @@
+/* ===========================
+   Fund AZ Schools — Student Advocacy Campaign
+   Shared stylesheet for all pages
+   =========================== */
+
+:root {
+  --cream: #f1ece2;
+  --navy: #223042;
+  --rust: #c1522a;
+  --blue: #2a3a6b;
+  --text: #2b2b2b;
+  --text-light: #555;
+  --white: #ffffff;
+  --border: #d9d2c4;
+  --max-width: 1000px;
+  --radius: 14px;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Verdana, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+img, svg.illustration {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--blue);
+}
+
+/* ---------- Top bar ---------- */
+
+.topbar {
+  height: 6px;
+  background: var(--rust);
+}
+
+/* ---------- Header / Nav ---------- */
+
+header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1rem 1.5rem;
+}
+
+.header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--rust);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.3rem 0.1rem;
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+nav a:hover,
+nav a.active {
+  border-bottom: 3px solid var(--rust);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding: 3rem 1.5rem 2rem;
+}
+
+.hero-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: var(--rust);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  color: var(--navy);
+  margin: 0.4rem 0 1rem;
+  line-height: 1.1;
+}
+
+.hero p.tagline {
+  font-size: 1.15rem;
+  color: var(--text-light);
+  max-width: 700px;
+  margin: 0 0 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--rust);
+  color: var(--white);
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: var(--shadow);
+  transition: transform 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn.secondary {
+  background: var(--white);
+  border: 2px solid var(--navy);
+  color: var(--navy);
+}
+
+/* ---------- Stat strip ---------- */
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--white);
+  margin: 1.5rem 0;
+}
+
+.stat {
+  padding: 1.5rem;
+  border-right: 1px solid var(--border);
+}
+
+.stat:last-child {
+  border-right: none;
+}
+
+.stat .big {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--rust);
+  display: block;
+}
+
+.stat p {
+  margin: 0.3rem 0 0;
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+/* ---------- Main content ---------- */
+
+main {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 1.5rem 2.5rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  color: var(--navy);
+  border-bottom: 3px solid var(--border);
+  padding-bottom: 0.4rem;
+}
+
+h3 {
+  color: var(--navy);
+}
+
+.label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--navy);
+  opacity: 0.7;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.fact-box {
+  background: var(--white);
+  border-left: 5px solid var(--rust);
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  margin: 1.25rem 0;
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Take action callout ---------- */
+
+.action-box {
+  background: var(--blue);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 1.75rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 1.5rem 0;
+}
+
+.action-box .qr {
+  width: 110px;
+  height: 110px;
+  background: var(--white);
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.action-box h3 {
+  color: var(--rust);
+  margin: 0 0 0.5rem;
+}
+
+.action-box p {
+  margin: 0.3rem 0;
+}
+
+.action-box a {
+  color: #ffd9c4;
+}
+
+/* ---------- Illustration ---------- */
+
+.illustration-wrap {
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+/* ---------- Tables ---------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: var(--white);
+}
+
+th, td {
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: var(--navy);
+  color: var(--white);
+}
+
+ul.resource-list li {
+  margin-bottom: 0.6rem;
+}
+
+.citation-list li {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+}
+
+footer a {
+  color: #ffb08a;
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+  .stat {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+}
